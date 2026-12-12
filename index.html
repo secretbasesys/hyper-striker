@@ -2408,7 +2408,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;cursor:poin
     const one = !!P.oneShot;
     const power = !!P.powerShot || P.fire > 0;
     const golden = !!g.golden;
-    const bonus = golden ? 0 : (bank && one ? 90 : bank ? 60 : one ? 45 : 0);
+    const bonus = bank && one ? 90 : bank ? 60 : one ? 45 : 0;   // 골든 골이어도 트릭 보너스는 준다
     g.score[team]++;
     g.state = "goal"; g.stateT = golden ? 2.8 : (bank || one) ? 2.6 : 2.5;
     g.goalInfo = {
