@@ -2434,7 +2434,7 @@ button{font-family:inherit;color:inherit;background:none;border:none;cursor:poin
     for (let i = 0; i < (bank ? 84 : 60); i++) g.fx.push({ t: "confetti", x: rnd(-HALF_W, HALF_W), y: rnd(-HALF_H, HALF_H * 0.2), vx: rnd(-18, 18), vy: rnd(-30, -8), rot: rnd(0, 6.28), vr: rnd(-6, 6), life: rnd(1.2, 2.4), max: 2.4, color: ["#5ef6ff", "#ff5ad8", "#ffe23d", "#ff7a2f", "#b6ff3d"][i % 5], size: rnd(1.2, 2.4) });
     // 팬 보너스 팝업 (뱅크 샷·원터치 골)
     if (mine && bonus > 0) {
-      g.fx.push({ t: "text", x: P.x, y: gy - Math.sign(gy) * 12, txt: "+" + bonus + " 팬", life: 1.5, max: 1.5, color: "#ffe23d", size: 4.2, sans: true });
+      g.fx.push({ t: "text", x: P.x, y: gy - Math.sign(gy) * 19, txt: "+" + bonus + " 팬", life: 1.5, max: 1.5, color: "#ffe23d", size: 4.2, sans: true });
       for (let i = 0; i < 14; i++) fxSpark(g, P.x, gy - Math.sign(gy) * 6, rnd(0, 6.28), rnd(10, 30), "#ffe23d", rnd(0.3, 0.6));
     }
     const tags = [];
