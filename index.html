@@ -3437,8 +3437,12 @@ button{font-family:inherit;color:inherit;background:none;border:none;cursor:poin
       myStriker: snap.myStriker, ally1: snap.ally1, ally2: snap.ally2, enemies: snap.enemies,
       mods: snap.mods, diffMult: snap.diffMult, streak: snap.streak || 0, linkIndex: snap.linkIndex
     };
-    ["scr-title", "scr-league", "scr-lineup", "scr-train", "scr-arcade", "scr-daily", "scr-codex"].forEach(id => $(id) && $(id).classList.remove("show"));
+    ["scr-title", "scr-league", "scr-lineup", "scr-train", "scr-arcade", "scr-daily", "scr-codex", "scr-practice"].forEach(id => $(id) && $(id).classList.remove("show"));
     $("hud").classList.remove("hidden");
+    $("hud").classList.remove("practice");
+    $("sbMe").textContent = "나";
+    $("sbThem").textContent = "상대";
+    $("hintMove").textContent = "화면을 끌어 이동";
     HS.ENGINE.restore(snap, U.meta.training);
     U.paused = false;
     HS.AUDIO.resume(); HS.AUDIO.music("match");
